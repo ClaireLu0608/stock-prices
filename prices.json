@@ -1,559 +1,559 @@
 {
-  "fetched_at_utc": "2026-12-24T19:27:28Z",
-  "fetched_at_unix": 1798140448,
+  "fetched_at_utc": "2026-12-24T23:42:50Z",
+  "fetched_at_unix": 1798155770,
   "source": "finnhub.io/api/v1/quote + query1.finance.yahoo.com/v8/finance/chart",
   "symbols_requested": 55,
   "symbols_ok": 55,
   "quotes": {
     "COP": {
-      "price": 136.27,
-      "change": 0.9,
-      "change_pct": 0.6648,
+      "price": 136.24,
+      "change": 0.87,
+      "change_pct": 0.6427,
       "prev_close": 135.37,
-      "open": 134.96,
+      "open": 135.32,
       "high": 136.89,
-      "low": 134.96,
-      "quote_unix": 1798138557
+      "low": 135.21,
+      "quote_unix": 1798146000
     },
     "NEM": {
-      "price": 108.72,
-      "change": 0.92,
-      "change_pct": 0.8534,
+      "price": 108.69,
+      "change": 0.89,
+      "change_pct": 0.8256,
       "prev_close": 107.8,
-      "open": 109.275,
+      "open": 108.87,
       "high": 109.42,
       "low": 108,
-      "quote_unix": 1798139899
+      "quote_unix": 1798146000
     },
     "JPM": {
-      "price": 311.54,
-      "change": 2.55,
-      "change_pct": 0.8253,
+      "price": 311.5,
+      "change": 2.51,
+      "change_pct": 0.8123,
       "prev_close": 308.99,
-      "open": 310.5,
+      "open": 310.58,
       "high": 312.15,
       "low": 309.9175,
-      "quote_unix": 1798140334
+      "quote_unix": 1798146000
     },
     "TSM": {
-      "price": 348.15,
-      "change": -1.7,
-      "change_pct": -0.4859,
+      "price": 348.11,
+      "change": -1.74,
+      "change_pct": -0.4974,
       "prev_close": 349.85,
-      "open": 350.34,
+      "open": 349.85,
       "high": 352.81,
       "low": 346.88,
-      "quote_unix": 1798140281
+      "quote_unix": 1798146000
     },
     "XOM": {
-      "price": 160.19,
-      "change": 1.01,
-      "change_pct": 0.6345,
+      "price": 160.16,
+      "change": 0.98,
+      "change_pct": 0.6157,
       "prev_close": 159.18,
-      "open": 159.46,
+      "open": 159.52,
       "high": 160.235,
       "low": 159.27,
-      "quote_unix": 1798140341
+      "quote_unix": 1798146000
     },
     "SLB": {
-      "price": 47.04,
-      "change": 0.66,
-      "change_pct": 1.423,
+      "price": 47.03,
+      "change": 0.65,
+      "change_pct": 1.4015,
       "prev_close": 46.38,
-      "open": 46.275,
+      "open": 46.2,
       "high": 47.22,
       "low": 46.2,
-      "quote_unix": 1798139619
+      "quote_unix": 1798146000
     },
     "VOO": {
-      "price": 680.72,
-      "change": 5.33,
-      "change_pct": 0.7892,
+      "price": 680.68,
+      "change": 5.29,
+      "change_pct": 0.7833,
       "prev_close": 675.39,
-      "open": 677.035,
+      "open": 677.36,
       "high": 680.83,
       "low": 677.02,
-      "quote_unix": 1798140313
+      "quote_unix": 1798146000
     },
     "QQQ": {
-      "price": 680.88,
-      "change": 3.62,
-      "change_pct": 0.5345,
+      "price": 680.84,
+      "change": 3.58,
+      "change_pct": 0.5286,
       "prev_close": 677.26,
-      "open": 678.7,
+      "open": 679.05,
       "high": 683.4863,
       "low": 678.54,
-      "quote_unix": 1798140354
+      "quote_unix": 1798146000
     },
     "XLE": {
-      "price": 62.1,
-      "change": 0.56,
-      "change_pct": 0.91,
+      "price": 62.08,
+      "change": 0.54,
+      "change_pct": 0.8775,
       "prev_close": 61.54,
-      "open": 61.48,
+      "open": 61.51,
       "high": 62.215,
       "low": 61.47,
-      "quote_unix": 1798140045
+      "quote_unix": 1798146000
     },
     "XLK": {
-      "price": 167.59,
-      "change": 0.78,
-      "change_pct": 0.4676,
+      "price": 167.56,
+      "change": 0.75,
+      "change_pct": 0.4496,
       "prev_close": 166.81,
-      "open": 167.035,
+      "open": 167,
       "high": 168.28,
       "low": 166.79,
-      "quote_unix": 1798138975
+      "quote_unix": 1798146000
     },
     "XLF": {
-      "price": 56.08,
-      "change": 0.56,
-      "change_pct": 1.0086,
+      "price": 56.1,
+      "change": 0.58,
+      "change_pct": 1.0447,
       "prev_close": 55.52,
-      "open": 55.745,
+      "open": 55.78,
       "high": 56.1,
       "low": 55.66,
-      "quote_unix": 1798140252
+      "quote_unix": 1798146000
     },
     "XLV": {
-      "price": 181.45,
-      "change": 1.69,
-      "change_pct": 0.9401,
+      "price": 181.48,
+      "change": 1.72,
+      "change_pct": 0.9568,
       "prev_close": 179.76,
-      "open": 180.395,
+      "open": 180.5,
       "high": 181.5,
       "low": 180.09,
-      "quote_unix": 1798140064
+      "quote_unix": 1798146000
     },
     "XLU": {
-      "price": 43.7,
-      "change": 0.35,
-      "change_pct": 0.8074,
+      "price": 43.69,
+      "change": 0.34,
+      "change_pct": 0.7843,
       "prev_close": 43.35,
-      "open": 43.36,
+      "open": 43.42,
       "high": 43.71,
       "low": 43.35,
-      "quote_unix": 1798139302
+      "quote_unix": 1798146000
     },
     "XLP": {
-      "price": 88.99,
-      "change": 0.62,
-      "change_pct": 0.7016,
+      "price": 89.01,
+      "change": 0.64,
+      "change_pct": 0.7242,
       "prev_close": 88.37,
-      "open": 88.51,
+      "open": 88.48,
       "high": 89.02,
       "low": 88.4601,
-      "quote_unix": 1798140343
+      "quote_unix": 1798146000
     },
     "XLY": {
-      "price": 119.04,
-      "change": 0.65,
-      "change_pct": 0.549,
+      "price": 119.01,
+      "change": 0.62,
+      "change_pct": 0.5237,
       "prev_close": 118.39,
-      "open": 119,
+      "open": 119.12,
       "high": 119.29,
       "low": 118.84,
-      "quote_unix": 1798136433
+      "quote_unix": 1798146000
     },
     "XLI": {
-      "price": 169.69,
-      "change": 1.12,
-      "change_pct": 0.6644,
+      "price": 169.66,
+      "change": 1.09,
+      "change_pct": 0.6466,
       "prev_close": 168.57,
-      "open": 168.79,
+      "open": 168.81,
       "high": 169.985,
       "low": 168.37,
-      "quote_unix": 1798137826
+      "quote_unix": 1798146000
     },
     "XLB": {
-      "price": 49.74,
-      "change": 0.43,
-      "change_pct": 0.872,
+      "price": 49.73,
+      "change": 0.42,
+      "change_pct": 0.8518,
       "prev_close": 49.31,
-      "open": 49.42,
+      "open": 49.47,
       "high": 49.76,
       "low": 49.32,
-      "quote_unix": 1798138980
+      "quote_unix": 1798146000
     },
     "XLRE": {
-      "price": 45.18,
-      "change": 0.54,
-      "change_pct": 1.2097,
+      "price": 45.17,
+      "change": 0.53,
+      "change_pct": 1.1873,
       "prev_close": 44.64,
-      "open": 44.76,
+      "open": 44.74,
       "high": 45.19,
       "low": 44.68,
-      "quote_unix": 1798138979
+      "quote_unix": 1798146000
     },
     "XLC": {
-      "price": 118.06,
-      "change": 1.44,
-      "change_pct": 1.2348,
+      "price": 118.03,
+      "change": 1.41,
+      "change_pct": 1.2091,
       "prev_close": 116.62,
-      "open": 116.94,
+      "open": 117.08,
       "high": 118.09,
       "low": 116.88,
-      "quote_unix": 1798138980
+      "quote_unix": 1798146000
     },
     "GLD": {
-      "price": 332.48,
-      "change": 1.17,
-      "change_pct": 0.3531,
+      "price": 332.44,
+      "change": 1.13,
+      "change_pct": 0.3411,
       "prev_close": 331.31,
-      "open": 333.945,
+      "open": 333,
       "high": 334.105,
       "low": 332.05,
-      "quote_unix": 1798140241
+      "quote_unix": 1798146000
     },
     "TLT": {
-      "price": 79.69,
-      "change": -0.2,
-      "change_pct": -0.2503,
+      "price": 79.67,
+      "change": -0.22,
+      "change_pct": -0.2754,
       "prev_close": 79.89,
-      "open": 79.8925,
-      "high": 79.9025,
+      "open": 79.86,
+      "high": 79.865,
       "low": 79.67,
-      "quote_unix": 1798140280
+      "quote_unix": 1798146000
     },
     "SHY": {
-      "price": 81.11,
-      "change": 0.03,
-      "change_pct": 0.037,
+      "price": 81.13,
+      "change": 0.05,
+      "change_pct": 0.0617,
       "prev_close": 81.08,
-      "open": 81.1225,
-      "high": 81.14,
+      "open": 81.125,
+      "high": 81.13,
       "low": 81.1,
-      "quote_unix": 1798137250
+      "quote_unix": 1798145642
     },
     "USO": {
-      "price": 136.05,
-      "change": -1.42,
-      "change_pct": -1.033,
+      "price": 136.02,
+      "change": -1.45,
+      "change_pct": -1.0548,
       "prev_close": 137.47,
-      "open": 136.215,
+      "open": 135.79,
       "high": 137.22,
       "low": 135.69,
-      "quote_unix": 1798140070
+      "quote_unix": 1798146000
     },
     "IWM": {
-      "price": 268.11,
-      "change": 1.34,
-      "change_pct": 0.5023,
+      "price": 268.07,
+      "change": 1.3,
+      "change_pct": 0.4873,
       "prev_close": 266.77,
-      "open": 267.68,
+      "open": 267.55,
       "high": 268.88,
       "low": 266.73,
-      "quote_unix": 1798140371
+      "quote_unix": 1798146000
     },
     "HYG": {
-      "price": 76.39,
-      "change": 0.19,
-      "change_pct": 0.2493,
+      "price": 76.37,
+      "change": 0.17,
+      "change_pct": 0.2231,
       "prev_close": 76.2,
-      "open": 76.225,
+      "open": 76.23,
       "high": 76.39,
       "low": 76.2,
-      "quote_unix": 1798139231
+      "quote_unix": 1798146000
     },
     "UUP": {
-      "price": 29.69,
-      "change": -0.06,
-      "change_pct": -0.2017,
+      "price": 29.68,
+      "change": -0.07,
+      "change_pct": -0.2353,
       "prev_close": 29.75,
-      "open": 29.6825,
+      "open": 29.68,
       "high": 29.6974,
       "low": 29.65,
-      "quote_unix": 1798138454
+      "quote_unix": 1798146000
     },
     "NVDA": {
-      "price": 141.86,
-      "change": 1.05,
-      "change_pct": 0.7457,
+      "price": 141.83,
+      "change": 1.02,
+      "change_pct": 0.7244,
       "prev_close": 140.81,
-      "open": 140.415,
+      "open": 140.02,
       "high": 143.5684,
       "low": 139.88,
-      "quote_unix": 1798140378
+      "quote_unix": 1798146000
     },
     "AMD": {
-      "price": 481.14,
-      "change": -6.48,
-      "change_pct": -1.3289,
+      "price": 481.1,
+      "change": -6.52,
+      "change_pct": -1.3371,
       "prev_close": 487.62,
-      "open": 485.335,
+      "open": 484.7,
       "high": 492.1695,
       "low": 478.03,
-      "quote_unix": 1798140350
+      "quote_unix": 1798146000
     },
     "CVX": {
-      "price": 209.77,
-      "change": 1.27,
-      "change_pct": 0.6091,
+      "price": 209.73,
+      "change": 1.23,
+      "change_pct": 0.5899,
       "prev_close": 208.5,
-      "open": 208.35,
+      "open": 208.5,
       "high": 210.27,
-      "low": 208.35,
-      "quote_unix": 1798140209
+      "low": 208.43,
+      "quote_unix": 1798146000
     },
     "AEM": {
-      "price": 171.48,
-      "change": 1.22,
-      "change_pct": 0.7166,
+      "price": 171.45,
+      "change": 1.19,
+      "change_pct": 0.6989,
       "prev_close": 170.26,
-      "open": 172.505,
+      "open": 172.49,
       "high": 173.07,
       "low": 170.63,
-      "quote_unix": 1798139614
+      "quote_unix": 1798146000
     },
     "GS": {
-      "price": 819.23,
-      "change": 3.62,
-      "change_pct": 0.4438,
+      "price": 819.19,
+      "change": 3.58,
+      "change_pct": 0.4389,
       "prev_close": 815.61,
-      "open": 817.625,
+      "open": 819.04,
       "high": 822.48,
       "low": 815.77,
-      "quote_unix": 1798137145
+      "quote_unix": 1798146000
     },
     "MU": {
-      "price": 760.23,
-      "change": -10.8,
-      "change_pct": -1.4007,
+      "price": 760.19,
+      "change": -10.84,
+      "change_pct": -1.4059,
       "prev_close": 771.03,
-      "open": 766.455,
+      "open": 765.02,
       "high": 783.35,
       "low": 755.28,
-      "quote_unix": 1798140392
+      "quote_unix": 1798146000
     },
     "AVGO": {
-      "price": 398.42,
-      "change": -1.23,
-      "change_pct": -0.3078,
+      "price": 398.38,
+      "change": -1.27,
+      "change_pct": -0.3178,
       "prev_close": 399.65,
-      "open": 399.565,
+      "open": 400.01,
       "high": 401.18,
       "low": 396.3201,
-      "quote_unix": 1798140352
+      "quote_unix": 1798146000
     },
     "WMT": {
-      "price": 124.74,
-      "change": 1.39,
-      "change_pct": 1.1269,
+      "price": 124.71,
+      "change": 1.36,
+      "change_pct": 1.1026,
       "prev_close": 123.35,
-      "open": 123.7275,
+      "open": 124.015,
       "high": 124.82,
       "low": 123.36,
-      "quote_unix": 1798140338
+      "quote_unix": 1798146000
     },
     "HD": {
-      "price": 332.44,
-      "change": 1.03,
-      "change_pct": 0.3108,
+      "price": 332.4,
+      "change": 0.99,
+      "change_pct": 0.2987,
       "prev_close": 331.41,
-      "open": 332.005,
+      "open": 331.77,
       "high": 333.23,
       "low": 330.63,
-      "quote_unix": 1798140329
+      "quote_unix": 1798146000
     },
     "AAPL": {
-      "price": 345.71,
-      "change": 3.28,
-      "change_pct": 0.9579,
+      "price": 345.67,
+      "change": 3.24,
+      "change_pct": 0.9462,
       "prev_close": 342.43,
-      "open": 343.0175,
+      "open": 343.575,
       "high": 345.83,
       "low": 342.6005,
-      "quote_unix": 1798140399
+      "quote_unix": 1798146000
     },
     "MSFT": {
-      "price": 466.67,
-      "change": 6.46,
-      "change_pct": 1.4037,
+      "price": 466.63,
+      "change": 6.42,
+      "change_pct": 1.395,
       "prev_close": 460.21,
-      "open": 464.285,
+      "open": 465.28,
       "high": 466.88,
       "low": 462.58,
-      "quote_unix": 1798140399
+      "quote_unix": 1798146000
     },
     "GOOGL": {
-      "price": 292.95,
-      "change": 3.53,
-      "change_pct": 1.2197,
+      "price": 292.91,
+      "change": 3.49,
+      "change_pct": 1.2059,
       "prev_close": 289.42,
-      "open": 290.715,
+      "open": 291.5,
       "high": 293.52,
-      "low": 290.715,
-      "quote_unix": 1798140354
+      "low": 290.9,
+      "quote_unix": 1798146000
     },
     "META": {
-      "price": 736.93,
-      "change": 6.71,
-      "change_pct": 0.9189,
+      "price": 736.89,
+      "change": 6.67,
+      "change_pct": 0.9134,
       "prev_close": 730.22,
-      "open": 731.5525,
+      "open": 731.765,
       "high": 744.64,
       "low": 729.51,
-      "quote_unix": 1798140343
+      "quote_unix": 1798146000
     },
     "AMZN": {
-      "price": 274.25,
-      "change": 1.01,
-      "change_pct": 0.3696,
+      "price": 274.21,
+      "change": 0.97,
+      "change_pct": 0.355,
       "prev_close": 273.24,
-      "open": 274.465,
+      "open": 274.66,
       "high": 275.6,
       "low": 273.15,
-      "quote_unix": 1798140352
+      "quote_unix": 1798146000
     },
     "TSLA": {
-      "price": 393.56,
-      "change": -0.46,
-      "change_pct": -0.1167,
+      "price": 393.52,
+      "change": -0.5,
+      "change_pct": -0.1269,
       "prev_close": 394.02,
-      "open": 397.775,
+      "open": 399.25,
       "high": 399.5,
       "low": 393,
-      "quote_unix": 1798140383
+      "quote_unix": 1798146000
     },
     "LLY": {
-      "price": 1349.85,
-      "change": 20.62,
-      "change_pct": 1.5513,
+      "price": 1349.81,
+      "change": 20.58,
+      "change_pct": 1.5483,
       "prev_close": 1329.23,
-      "open": 1334.68,
+      "open": 1334,
       "high": 1351.11,
       "low": 1332.5,
-      "quote_unix": 1798140334
+      "quote_unix": 1798146000
     },
     "UNH": {
-      "price": 350.39,
-      "change": 4.08,
-      "change_pct": 1.1781,
+      "price": 350.35,
+      "change": 4.04,
+      "change_pct": 1.1666,
       "prev_close": 346.31,
-      "open": 347.55,
+      "open": 347.38,
       "high": 353.635,
       "low": 346,
-      "quote_unix": 1798140329
+      "quote_unix": 1798146000
     },
     "JNJ": {
-      "price": 257.8,
-      "change": 1.63,
-      "change_pct": 0.6363,
+      "price": 257.76,
+      "change": 1.59,
+      "change_pct": 0.6207,
       "prev_close": 256.17,
-      "open": 257.075,
+      "open": 257,
       "high": 257.89,
       "low": 256.2357,
-      "quote_unix": 1798140345
+      "quote_unix": 1798146000
     },
     "PG": {
-      "price": 176.46,
-      "change": 1.33,
-      "change_pct": 0.7594,
+      "price": 176.49,
+      "change": 1.36,
+      "change_pct": 0.7766,
       "prev_close": 175.13,
-      "open": 175.255,
+      "open": 175.16,
       "high": 176.49,
       "low": 175.14,
-      "quote_unix": 1798139899
+      "quote_unix": 1798146000
     },
     "KO": {
-      "price": 94.09,
-      "change": 0.5,
-      "change_pct": 0.5342,
+      "price": 94.07,
+      "change": 0.48,
+      "change_pct": 0.5129,
       "prev_close": 93.59,
-      "open": 93.685,
+      "open": 93.61,
       "high": 94.18,
       "low": 93.59,
-      "quote_unix": 1798140338
+      "quote_unix": 1798146000
     },
     "COST": {
-      "price": 1051.85,
-      "change": 5.28,
-      "change_pct": 0.5045,
+      "price": 1051.81,
+      "change": 5.24,
+      "change_pct": 0.5007,
       "prev_close": 1046.57,
-      "open": 1049.05,
+      "open": 1050.34,
       "high": 1053.085,
       "low": 1047.38,
-      "quote_unix": 1798140309
+      "quote_unix": 1798141542
     },
     "CAT": {
-      "price": 588.82,
-      "change": 2.42,
-      "change_pct": 0.4127,
+      "price": 588.78,
+      "change": 2.38,
+      "change_pct": 0.4059,
       "prev_close": 586.4,
-      "open": 587.525,
+      "open": 586.57,
       "high": 591.4472,
       "low": 584.4,
-      "quote_unix": 1798139501
+      "quote_unix": 1798146000
     },
     "GE": {
-      "price": 360.16,
-      "change": 4.09,
-      "change_pct": 1.1487,
+      "price": 360.12,
+      "change": 4.05,
+      "change_pct": 1.1374,
       "prev_close": 356.07,
-      "open": 356.73,
+      "open": 356.46,
       "high": 361.61,
       "low": 355.2901,
-      "quote_unix": 1798140374
+      "quote_unix": 1798146000
     },
     "LIN": {
-      "price": 508.29,
-      "change": 3.59,
-      "change_pct": 0.7113,
+      "price": 508.25,
+      "change": 3.55,
+      "change_pct": 0.7034,
       "prev_close": 504.7,
-      "open": 504.98,
+      "open": 504.71,
       "high": 508.73,
       "low": 504.7001,
-      "quote_unix": 1798135500
+      "quote_unix": 1798142178
     },
     "NEE": {
-      "price": 83.97,
-      "change": 0.44,
-      "change_pct": 0.5268,
+      "price": 83.95,
+      "change": 0.42,
+      "change_pct": 0.5028,
       "prev_close": 83.53,
-      "open": 83.66,
+      "open": 83.79,
       "high": 84.005,
       "low": 83.5001,
-      "quote_unix": 1798140329
+      "quote_unix": 1798146000
     },
     "PLD": {
-      "price": 133.07,
-      "change": 1.37,
-      "change_pct": 1.0402,
+      "price": 133.04,
+      "change": 1.34,
+      "change_pct": 1.0175,
       "prev_close": 131.7,
-      "open": 131.985,
+      "open": 131.97,
       "high": 133.25,
       "low": 131.855,
-      "quote_unix": 1798139893
+      "quote_unix": 1798146000
     },
     "BAC": {
-      "price": 47.46,
-      "change": 0.57,
-      "change_pct": 1.2156,
+      "price": 47.45,
+      "change": 0.56,
+      "change_pct": 1.1943,
       "prev_close": 46.89,
-      "open": 47.13,
+      "open": 47.17,
       "high": 47.49,
       "low": 46.9901,
-      "quote_unix": 1798140334
+      "quote_unix": 1798146000
     },
     "BRK.B": {
-      "price": 587.88,
-      "change": 2.46,
-      "change_pct": 0.4202,
+      "price": 587.84,
+      "change": 2.42,
+      "change_pct": 0.4134,
       "prev_close": 585.42,
-      "open": 587.15,
+      "open": 586.8,
       "high": 588.5,
       "low": 585.76,
-      "quote_unix": 1798139891
+      "quote_unix": 1798146000
     },
     "ORCL": {
-      "price": 120.07,
-      "change": 2.25,
-      "change_pct": 1.9097,
+      "price": 120.04,
+      "change": 2.22,
+      "change_pct": 1.8842,
       "prev_close": 117.82,
-      "open": 119.665,
+      "open": 119.51,
       "high": 120.81,
       "low": 118.9,
-      "quote_unix": 1798140418
+      "quote_unix": 1798146000
     }
   },
   "errors": [],
@@ -615,18 +615,18 @@
       "desc": "黄金期货，美元/盎司"
     },
     "US10Y": {
-      "price": 5.03,
+      "price": 5.028,
       "prev_close": 5.028,
-      "change": 0.002,
-      "change_pct": 0.0398,
+      "change": 0.0,
+      "change_pct": 0.0,
       "symbol": "^TNX",
       "desc": "10 年期美国国债利息，%"
     },
     "US30Y": {
-      "price": 5.434,
+      "price": 5.432,
       "prev_close": 5.426,
-      "change": 0.008,
-      "change_pct": 0.1474,
+      "change": 0.006,
+      "change_pct": 0.1106,
       "symbol": "^TYX",
       "desc": "30 年期美国国债利息，%"
     },
